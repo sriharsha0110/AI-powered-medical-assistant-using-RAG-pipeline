@@ -1,0 +1,9 @@
+Dengue fever is a mosquito-borne viral infection. Symptoms include high fever, severe headache, pain behind the eyes, joint and muscle pain, rash, and mild bleeding. There is no specific treatment. Rest, fluids, and paracetamol are recommended.
+
+Diabetes is a chronic disease that occurs when the pancreas does not produce enough insulin. Type 1 diabetes requires insulin therapy. Type 2 diabetes can be managed with lifestyle changes, oral medication, or insulin. Symptoms include frequent urination, excessive thirst, blurred vision, and fatigue.
+
+Hypertension or high blood pressure is when blood pressure is consistently above 130/80 mmHg. It is called the silent killer because it often has no symptoms. Risk factors include obesity, smoking, stress, and high salt diet. Treatment includes lifestyle changes and antihypertensive medications.
+
+Malaria is caused by Plasmodium parasites transmitted through the bite of infected female Anopheles mosquitoes. Symptoms include fever, chills, headache, nausea, and vomiting. Diagnosis is confirmed by blood test. Treatment includes artemisinin-based combination therapies.
+
+Tuberculosis (TB) is an infectious disease caused by Mycobacterium tuberculosis. It mainly affects the lungs. Symptoms include persistent cough, chest pain, coughing up blood, fatigue, fever, night sweats, and weight loss. TB is treatable with a 6-month course of antibiotics.
